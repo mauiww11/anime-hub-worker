@@ -46,8 +46,8 @@
     "rating": 7.1,
     "averageScore": 71,
     "meanScore": 86,
-    "popularity": 830,
-    "trending": 2,
+    "popularity": 835,
+    "trending": 0,
     "favourites": 30,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -63,8 +63,8 @@
       "site": "youtube",
       "url": "https://www.youtube.com/watch?v=sKXK-6uZHjI"
     },
-    "nextEpisode": 23,
-    "nextAiringAt": 1796781600
+    "nextEpisode": 24,
+    "nextAiringAt": 1797386400
   },
   {
     "animeId": 62218,
@@ -118,9 +118,9 @@
     ],
     "rating": 0,
     "averageScore": 0,
-    "meanScore": 63,
-    "popularity": 300,
-    "trending": 1,
+    "meanScore": 61,
+    "popularity": 317,
+    "trending": 2,
     "favourites": 3,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -132,8 +132,8 @@
     "mal_url": "https://myanimelist.net/anime/62218",
     "anilist_url": "https://anilist.co/anime/214974",
     "trailer": null,
-    "nextEpisode": 23,
-    "nextAiringAt": 1796781600
+    "nextEpisode": 25,
+    "nextAiringAt": 1797386400
   },
   {
     "animeId": 52480,
@@ -334,11 +334,11 @@
     "studiosNames": [
       "ENGI"
     ],
-    "rating": 7,
-    "averageScore": 70,
+    "rating": 6.9,
+    "averageScore": 69,
     "meanScore": 71,
-    "popularity": 28385,
-    "trending": 69,
+    "popularity": 28472,
+    "trending": 22,
     "favourites": 401,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -354,8 +354,8 @@
       "site": "youtube",
       "url": "https://www.youtube.com/watch?v=8AnNxEp733c"
     },
-    "nextEpisode": 10,
-    "nextAiringAt": 1796819400
+    "nextEpisode": 11,
+    "nextAiringAt": 1797424200
   },
   {
     "animeId": 65409,
@@ -389,7 +389,7 @@
     "averageScore": 0,
     "meanScore": 30,
     "popularity": 57,
-    "trending": 1,
+    "trending": 0,
     "favourites": 2,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -401,8 +401,8 @@
     "mal_url": "https://myanimelist.net/anime/65409",
     "anilist_url": "https://anilist.co/anime/217282",
     "trailer": null,
-    "nextEpisode": 8,
-    "nextAiringAt": 1796820840
+    "nextEpisode": 9,
+    "nextAiringAt": 1797425640
   },
   {
     "animeId": 64084,
@@ -443,7 +443,7 @@
         "name": "Cute Girls Doing Cute Things",
         "description": "Centers around female characters doing cute activities, usually with little to no emphasis on drama and conflict.\n",
         "category": "Theme-Slice of Life",
-        "rank": 85,
+        "rank": 88,
         "isGeneralSpoiler": false,
         "isMediaSpoiler": false,
         "isAdult": false
@@ -453,7 +453,27 @@
         "name": "Meta",
         "description": "Features fourth wall-breaking references to itself or genre tropes.",
         "category": "Theme-Other",
-        "rank": 82,
+        "rank": 84,
+        "isGeneralSpoiler": false,
+        "isMediaSpoiler": false,
+        "isAdult": false
+      },
+      {
+        "id": 29,
+        "name": "Magic",
+        "description": "Prominently features magical elements or the use of magic.",
+        "category": "Theme-Fantasy",
+        "rank": 80,
+        "isGeneralSpoiler": false,
+        "isMediaSpoiler": false,
+        "isAdult": false
+      },
+      {
+        "id": 39,
+        "name": "Parody",
+        "description": "Features deliberate exaggeration of popular tropes or a particular genre to comedic effect.",
+        "category": "Theme-Comedy",
+        "rank": 80,
         "isGeneralSpoiler": false,
         "isMediaSpoiler": false,
         "isAdult": false
@@ -499,21 +519,21 @@
         "isAdult": false
       },
       {
-        "id": 39,
-        "name": "Parody",
-        "description": "Features deliberate exaggeration of popular tropes or a particular genre to comedic effect.",
-        "category": "Theme-Comedy",
-        "rank": 77,
+        "id": 1342,
+        "name": "Clone",
+        "description": "Prominently features a character who is an artificial exact copy of another organism.",
+        "category": "Cast-Traits",
+        "rank": 60,
         "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
+        "isMediaSpoiler": true,
         "isAdult": false
       },
       {
-        "id": 29,
-        "name": "Magic",
-        "description": "Prominently features magical elements or the use of magic.",
-        "category": "Theme-Fantasy",
-        "rank": 73,
+        "id": 1564,
+        "name": "Estranged Family",
+        "description": "At least one family member of the MC intentionally distances themselves or a family distances themselves from a person related to the MC.",
+        "category": "Cast-Main Cast",
+        "rank": 60,
         "isGeneralSpoiler": false,
         "isMediaSpoiler": false,
         "isAdult": false
@@ -569,30 +589,10 @@
         "isAdult": false
       },
       {
-        "id": 1342,
-        "name": "Clone",
-        "description": "Prominently features a character who is an artificial exact copy of another organism.",
-        "category": "Cast-Traits",
-        "rank": 40,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": true,
-        "isAdult": false
-      },
-      {
         "id": 1537,
         "name": "Coastal",
         "description": "Story prominently takes place near the beach or around a coastal area/town. Setting is near the ocean.",
         "category": "Setting-Scene",
-        "rank": 40,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 1564,
-        "name": "Estranged Family",
-        "description": "At least one family member of the MC intentionally distances themselves or a family distances themselves from a person related to the MC.",
-        "category": "Cast-Main Cast",
         "rank": 40,
         "isGeneralSpoiler": false,
         "isMediaSpoiler": false,
@@ -692,9 +692,9 @@
     "rating": 7,
     "averageScore": 70,
     "meanScore": 71,
-    "popularity": 26353,
-    "trending": 285,
-    "favourites": 318,
+    "popularity": 26638,
+    "trending": 86,
+    "favourites": 321,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
     "isLicensed": true,
@@ -709,8 +709,8 @@
       "site": "youtube",
       "url": "https://www.youtube.com/watch?v=snJZD9vxfHY"
     },
-    "nextEpisode": 10,
-    "nextAiringAt": 1796821200
+    "nextEpisode": 11,
+    "nextAiringAt": 1797426000
   },
   {
     "animeId": 58518,
@@ -1002,9 +1002,9 @@
     "rating": 7,
     "averageScore": 70,
     "meanScore": 71,
-    "popularity": 17615,
-    "trending": 155,
-    "favourites": 223,
+    "popularity": 17719,
+    "trending": 41,
+    "favourites": 227,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
     "isLicensed": true,
@@ -1019,256 +1019,8 @@
       "site": "youtube",
       "url": "https://www.youtube.com/watch?v=gY0hpk9E7p8"
     },
-    "nextEpisode": 10,
-    "nextAiringAt": 1796821200
-  },
-  {
-    "animeId": 59204,
-    "anilistId": 178868,
-    "title": "Magic Knight Rayearth (2026)",
-    "titleRomaji": "Magic Knight Rayearth (2026)",
-    "titleEnglish": "Magic Knight Rayearth (2026)",
-    "titleNative": "魔法騎士レイアース (2026)",
-    "synonyms": [
-      "Magical Knight Rayearth New Project",
-      "เมจิกไนต์ เรย์เอิร์ธ"
-    ],
-    "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178868-mfp0HIHNJNAm.jpg",
-    "coverImageLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg",
-    "coverImageMedium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178868-mfp0HIHNJNAm.jpg",
-    "coverImageColor": "#e4a150",
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178868-l7VyM7j7LRtH.jpg",
-    "synopsis": "Hikaru Shidou, Umi Ryuuzaki, and Fuu Hououji aren't from Cephiro. While on a school field trip to the Tokyo Tower, the three girls' minds are on anything but different worlds filled with magic and wonder. That is, until Princess Emeraude, the Pillar of Cephiro, cries out for the Magic Knights to save her world--and that just happens to be those three! (Source: Crunchyroll)",
-    "type": "ANIME",
-    "format": "TV",
-    "status": "RELEASING",
-    "season": "FALL",
-    "seasonYear": 2026,
-    "seasonInt": 264,
-    "episodes": 0,
-    "duration": 23,
-    "genres": [
-      "Adventure",
-      "Fantasy",
-      "Mahou Shoujo",
-      "Mecha"
-    ],
-    "tags": [
-      {
-        "id": 98,
-        "name": "Female Protagonist",
-        "description": "Main character is female.",
-        "category": "Cast-Main Cast",
-        "rank": 97,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 53,
-        "name": "Shoujo",
-        "description": "Target demographic is teenage and young adult females.",
-        "category": "Demographic",
-        "rank": 95,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 244,
-        "name": "Isekai",
-        "description": "Features a character from a modern-day setting being transported into an alternate world and has to adapt to their new surroundings.",
-        "category": "Theme-Fantasy",
-        "rank": 92,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 66,
-        "name": "Super Power",
-        "description": "Prominently features characters with special abilities that allow them to do what would normally be physically or logically impossible.",
-        "category": "Theme-Fantasy",
-        "rank": 85,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 1752,
-        "name": "Medieval",
-        "description": "Partially or completely set in the Middle Ages or a Middle Ages-inspired setting. Commonly features elements such as European castles and knights.",
-        "category": "Setting-Time",
-        "rank": 80,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 29,
-        "name": "Magic",
-        "description": "Prominently features magical elements or the use of magic.",
-        "category": "Theme-Fantasy",
-        "rank": 79,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 85,
-        "name": "Tragedy",
-        "description": "Centers around tragic events and unhappy endings.",
-        "category": "Theme-Drama",
-        "rank": 79,
-        "isGeneralSpoiler": true,
-        "isMediaSpoiler": true,
-        "isAdult": false
-      },
-      {
-        "id": 99,
-        "name": "Henshin",
-        "description": "Prominently features character or costume transformations which often grant special abilities.",
-        "category": "Theme-Fantasy",
-        "rank": 79,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 159,
-        "name": "Super Robot",
-        "description": "Prominently features large robots often piloted by hot-blooded protagonists.",
-        "category": "Theme-Sci-Fi-Mecha",
-        "rank": 79,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 324,
-        "name": "Chibi",
-        "description": "Features \"super deformed\" character designs with smaller, rounder proportions and a cute look.",
-        "category": "Theme-Other",
-        "rank": 79,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 931,
-        "name": "Tomboy",
-        "description": "Features a girl who exhibits characteristics or behaviors considered in many cultures to be typical of boys.",
-        "category": "Cast-Traits",
-        "rank": 79,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 86,
-        "name": "Primarily Female Cast",
-        "description": "Main cast is mostly composed of female characters.",
-        "category": "Cast-Main Cast",
-        "rank": 70,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 780,
-        "name": "Ojou-sama",
-        "description": "Features a wealthy, high-class, oftentimes stuck up and demanding female character.",
-        "category": "Cast-Traits",
-        "rank": 65,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 175,
-        "name": "Robots",
-        "description": "Prominently features humanoid machines.",
-        "category": "Cast-Traits",
-        "rank": 60,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 1228,
-        "name": "Primarily Teen Cast",
-        "description": "Main cast is mostly composed of teen characters.",
-        "category": "Cast-Main Cast",
-        "rank": 60,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 251,
-        "name": "Archery",
-        "description": "Centers around the sport of archery, or prominently features the use of archery in combat.",
-        "category": "Theme-Action",
-        "rank": 53,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 43,
-        "name": "Swordplay",
-        "description": "Prominently features the use of swords in combat.",
-        "category": "Theme-Action",
-        "rank": 50,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      },
-      {
-        "id": 446,
-        "name": "Primarily Child Cast",
-        "description": "Main cast is mostly composed of characters below a high school age.",
-        "category": "Cast-Main Cast",
-        "rank": 30,
-        "isGeneralSpoiler": false,
-        "isMediaSpoiler": false,
-        "isAdult": false
-      }
-    ],
-    "studios": [
-      {
-        "id": 7229,
-        "name": "E&H Production",
-        "isMain": true,
-        "isAnimationStudio": false,
-        "siteUrl": "https://anilist.co/studio/7229"
-      }
-    ],
-    "studiosNames": [
-      "E&H Production"
-    ],
-    "rating": 6.8,
-    "averageScore": 68,
-    "meanScore": 69,
-    "popularity": 13299,
-    "trending": 79,
-    "favourites": 135,
-    "source": "MANGA",
-    "countryOfOrigin": "JP",
-    "isLicensed": true,
-    "isAdult": false,
-    "hashtag": "#魔法騎士レイアース",
-    "startDate": "2026-10-07",
-    "endDate": null,
-    "mal_url": "https://myanimelist.net/anime/59204",
-    "anilist_url": "https://anilist.co/anime/178868",
-    "trailer": {
-      "id": "67GqhfLw3ys",
-      "site": "youtube",
-      "url": "https://www.youtube.com/watch?v=67GqhfLw3ys"
-    },
-    "nextEpisode": 10,
-    "nextAiringAt": 1796827500
+    "nextEpisode": 11,
+    "nextAiringAt": 1797426000
   },
   {
     "animeId": 62534,
@@ -1383,9 +1135,9 @@
     ],
     "rating": 5.8,
     "averageScore": 58,
-    "meanScore": 63,
-    "popularity": 1708,
-    "trending": 12,
+    "meanScore": 64,
+    "popularity": 1718,
+    "trending": 1,
     "favourites": 21,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -1401,8 +1153,8 @@
       "site": "youtube",
       "url": "https://www.youtube.com/watch?v=bsNeADDQFD4"
     },
-    "nextEpisode": 11,
-    "nextAiringAt": 1796828400
+    "nextEpisode": 12,
+    "nextAiringAt": 1797433200
   },
   {
     "animeId": 53913,
@@ -1754,9 +1506,9 @@
     "rating": 7.5,
     "averageScore": 75,
     "meanScore": 75,
-    "popularity": 59617,
-    "trending": 363,
-    "favourites": 1070,
+    "popularity": 59791,
+    "trending": 112,
+    "favourites": 1071,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
     "isLicensed": true,
@@ -1771,8 +1523,8 @@
       "site": "youtube",
       "url": "https://www.youtube.com/watch?v=kbtRqqa2GyA"
     },
-    "nextEpisode": 11,
-    "nextAiringAt": 1796830200
+    "nextEpisode": 12,
+    "nextAiringAt": 1797435000
   },
   {
     "animeId": 64344,
@@ -1941,8 +1693,8 @@
     "rating": 4.9,
     "averageScore": 49,
     "meanScore": 49,
-    "popularity": 3906,
-    "trending": 20,
+    "popularity": 3941,
+    "trending": 6,
     "favourites": 25,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -1958,8 +1710,8 @@
       "site": "youtube",
       "url": "https://www.youtube.com/watch?v=ihJfkOT_0wU"
     },
-    "nextEpisode": 10,
-    "nextAiringAt": 1796830200
+    "nextEpisode": 11,
+    "nextAiringAt": 1797435000
   },
   {
     "animeId": 57612,
@@ -2040,9 +1792,9 @@
     "rating": 6.9,
     "averageScore": 69,
     "meanScore": 70,
-    "popularity": 38880,
-    "trending": 246,
-    "favourites": 533,
+    "popularity": 39050,
+    "trending": 87,
+    "favourites": 536,
     "source": "OTHER",
     "countryOfOrigin": "JP",
     "isLicensed": true,
@@ -2057,7 +1809,7 @@
       "site": "youtube",
       "url": "https://www.youtube.com/watch?v=YBWOrQCB9r0"
     },
-    "nextEpisode": 10,
-    "nextAiringAt": 1796831100
+    "nextEpisode": 11,
+    "nextAiringAt": 1797435900
   }
 ]
